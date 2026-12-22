@@ -7,6 +7,7 @@ Versión propia de la landing de LOPPI Cosmetics, lista para subir a un hosting 
 https://thepipo93.github.io/loppi-cosmetics-landing/
 
 Publicada en GitHub Pages desde `thepipo93/loppi-cosmetics-landing`. No reemplaza la página de Zapia.
+Verificada el 21-dic-2026: carga de fuente e imágenes sin errores y carrito con sérum + Cali por $137.000.
 
 ## Ver en local
 
@@ -42,4 +43,4 @@ No abrir `index.html` directamente con doble clic: la fuente y las rutas están 
 - Las imágenes son las que ya usaba LOPPI en Zapia; no se tomó una nueva sesión de fotos.
 - La interfaz se verificó en Chromium a 320, 390, 768, 1280 y 1440 px. No se probó en un teléfono real ni en Safari/iOS.
 
-Evidencia de auditoría: [DIAGNOSTICO.md](../../../output/web/loppi/DIAGNOSTICO.md).
+La evidencia local de auditoría está en `output/web/loppi/DIAGNOSTICO.md` dentro del proyecto de trabajo.
